@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Monika Agrawal
 
-<!--
-**MonikaAgrwl/MonikaAgrwl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Program Management professional with experience across Intuit, Oracle, IBM, and business operations leadership.
 
-Here are some ideas to get you started:
+## Certifications
+- Certified ScrumMaster (CSM)
+- PMP (In Progress)
+- Generative AI for Executives & Business Leaders
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Python
+- AI Agents
+- LangChain
+- LangGraph
+- Prompt Engineering
+
+## Projects
+- AI Meeting Minutes Agent (In Progress)
+- AI Status Reporting Agent (Planned)
+- AI RAID Log Agent (Planned)
+
+## Connect With Me
+LinkedIn: https://www.linkedin.com/in/monikaagrwl/
